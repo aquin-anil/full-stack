@@ -1,0 +1,8 @@
+{
+  "name": "Remix DevPath Academy",
+  "description": "A premium, interactive full-stack learning platform featuring structured roadmaps, coding exercises, and professional progress tracking for modern developers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
